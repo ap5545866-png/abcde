@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WellNest | Health & Wellness</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">Well<span>Nest</span></h2>
+
+            <button class="menu-btn" id="menuBtn">☰</button>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Health</a></li>
+                <li><a href="#tips">Tips</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Take Care of Your Health</h1>
+            <h2>Live a Happy & Healthy Life</h2>
+
+            <p>
+                Your health is your greatest wealth.
+                Start making healthy choices today.
+            </p>
+
+            <a href="#services" class="btn">Explore More</a>
+        </div>
+
+        <div class="hero-image">
+            <img
+              src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900"
+              alt="Healthy food">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <h2>About Health</h2>
+
+        <p>
+            Health is a state of physical, mental and social
+            well-being. A healthy lifestyle includes balanced
+            nutrition, physical activity, proper sleep and
+            mental relaxation.
+        </p>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section" id="services">
+        <h2>Our Health Categories</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600"
+                     alt="Healthy nutrition">
+                <h3>Healthy Food</h3>
+                <p>Enjoy balanced meals with fruits and vegetables.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600"
+                     alt="Fitness exercise">
+                <h3>Fitness</h3>
+                <p>Enjoy regular physical activity and movement.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1541781774459-bb2af2f05b55?w=600"
+                     alt="Comfortable bedroom">
+                <h3>Good Sleep</h3>
+                <p>Maintain a regular sleep schedule and relax.</p>
+            </div>
+
+            <div class="card">
+                <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=600"
+                     alt="Meditation and relaxation">
+                <h3>Mental Health</h3>
+                <p>Take breaks and make time for activities you enjoy.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Health Tips -->
+    <section class="tips section" id="tips">
+        <h2>Daily Health Tips</h2>
+
+        <div class="tip-box">
+            <p id="tipText">
+                Drink water regularly throughout the day.
+            </p>
+
+            <button class="btn" id="nextTip">
+                Next Tip
+            </button>
+        </div>
+    </section>
+
+    <!-- Daily Habits -->
+    <section class="section habits">
+        <h2>Daily Healthy Habits</h2>
+
+        <div class="habit-list">
+            <label><input type="checkbox"> Drink water regularly</label>
+            <label><input type="checkbox"> Eat balanced meals</label>
+            <label><input type="checkbox"> Enjoy physical activity</label>
+            <label><input type="checkbox"> Take a relaxing break</label>
+            <label><input type="checkbox"> Get enough sleep</label>
+        </div>
+
+        <p id="habitProgress">Completed: 0 / 5</p>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+
+            <input type="text"
+                   id="name"
+                   placeholder="Enter Your Name"
+                   required>
+
+            <input type="email"
+                   id="email"
+                   placeholder="Enter Your Email"
+                   required>
+
+            <textarea id="message"
+                      placeholder="Write Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Submit
+            </button>
+
+            <p id="formMessage"></p>
+
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>WellNest</h2>
+        <p>Stay Healthy, Stay Happy!</p>
+        <p>© 2026 WellNest. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
